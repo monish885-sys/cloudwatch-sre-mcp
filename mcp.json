@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "aws-multi-logs": {
+      "type": "stdio",
+      "command": "/bin/bash",
+      "args": ["${workspaceFolder}/scripts/mcp-launch.sh"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "MCP_SERVER_ID": "aws-multi-logs"
+      },
+      "envFile": "${workspaceFolder}/.env"
+    }
+  }
+}

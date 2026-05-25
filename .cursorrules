@@ -1,0 +1,31 @@
+# AWS SRE Investigator
+
+## GPT mini / free models
+
+Call **`sre_investigate` only** — paste the full user message into `query` (traceId, taskProgressId, timestamps).
+
+After the tool returns: **print Facts and Timeline in chat first**. Do not build Canvas until log analysis is complete.
+
+## CRITICAL: Text before Canvas
+
+1. Retrieve and vet raw log data (MCP tools).
+2. Print timeline table and facts in chat.
+3. Only then optional Canvas — never spend turns on theme/spacing before data is complete.
+
+## Cascade analysis
+
+If Service A shows 5xx/timeout at time T, check Service B logs at the same UTC window before final root cause.
+
+## Anti-hallucination
+
+- Cite tool output only.
+- **0 events** → say so; list playbook steps.
+- Pass `taskProgressId`, `eventTimestamp`, `logGroupName` when the console shows them.
+
+## MCP path
+
+Server id is **`aws-multi-logs`** (no spaces). Use `scripts/mcp-launch.sh` if the workspace path contains spaces.
+
+## Final reply
+
+**Root cause** · **Timeline** · **Mermaid** · **Fixes** · **Evidence**

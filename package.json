@@ -1,0 +1,14 @@
+{
+  "name": "cloudwatch-mcp-server",
+  "version": "6.4.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "mcp:smoke": "node --env-file=.env scripts/mcp-smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "dotenv": "^17.4.2"
+  }
+}

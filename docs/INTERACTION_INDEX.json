@@ -1,0 +1,90 @@
+{
+  "project": "cloudwatch-sre-mcp",
+  "workspace": "cloudwatch copy",
+  "exportDate": "2026-05-25",
+  "transcriptRoot": "docs/agent-transcripts",
+  "sessionCount": 10,
+  "sessions": [
+    {
+      "id": "8082966f-94e9-47a4-8847-c3c23036c2c6",
+      "transcript": "docs/agent-transcripts/8082966f-94e9-47a4-8847-c3c23036c2c6/8082966f-94e9-47a4-8847-c3c23036c2c6.jsonl",
+      "date": "2026-05-22",
+      "topics": ["architecture", "restructure", "remove-openai-api", "cursor-agent-only"],
+      "userQueries": 3,
+      "toolCalls": ["Glob", "Read", "Grep", "TodoWrite", "Write", "Shell", "Delete", "StrReplace"]
+    },
+    {
+      "id": "b47ca9f4-e790-42ea-a44a-296747744e41",
+      "transcript": "docs/agent-transcripts/b47ca9f4-e790-42ea-a44a-296747744e41/b47ca9f4-e790-42ea-a44a-296747744e41.jsonl",
+      "date": "2026-05-22",
+      "topics": ["trace-rca", "618712a216ea45b6d0f36d4fe2d35a49", "schoolai-service"],
+      "traceId": "618712a216ea45b6d0f36d4fe2d35a49",
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "rg"]
+    },
+    {
+      "id": "d0d528bd-428f-48af-a317-7f73ace8c963",
+      "transcript": "docs/agent-transcripts/d0d528bd-428f-48af-a317-7f73ace8c963/d0d528bd-428f-48af-a317-7f73ace8c963.jsonl",
+      "date": "2026-05-22",
+      "topics": ["trace-rca", "mermaid-flow", "studentId"],
+      "traceId": "a5c1c2e31010afddfa9df49ee9f3c206",
+      "studentId": "6a0a9138c50b705e2f755533",
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "rg", "ApplyPatch", "ReadLints"]
+    },
+    {
+      "id": "6d9645bf-ab49-45c6-8822-09d7d604f296",
+      "transcript": "docs/agent-transcripts/6d9645bf-ab49-45c6-8822-09d7d604f296/6d9645bf-ab49-45c6-8822-09d7d604f296.jsonl",
+      "date": "2026-05-25",
+      "topics": ["gpt-mini-accuracy", "fallback-automation", "cli-fix", "prompting", "fetch_logs_at_time", "sanitize-identifiers"],
+      "userQueries": 5,
+      "toolCallCount": 179,
+      "toolCalls": ["Read", "Glob", "Grep", "Write", "StrReplace", "Shell", "TodoWrite"]
+    },
+    {
+      "id": "e33afb2a-b1da-42cc-b178-2737bdadeec8",
+      "transcript": "docs/agent-transcripts/e33afb2a-b1da-42cc-b178-2737bdadeec8/e33afb2a-b1da-42cc-b178-2737bdadeec8.jsonl",
+      "date": "2026-05-25",
+      "topics": ["task-progress-getJourney", "canvas-diagram"],
+      "traceId": "6ec5175af7ae31be0df871290745f5fa",
+      "taskProgressId": "6a1290b4901ebb2538c695ad",
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "rg", "ApplyPatch", "ReadLints"]
+    },
+    {
+      "id": "0b318e7c-320e-428c-87b9-bae8505db5c1",
+      "transcript": "docs/agent-transcripts/0b318e7c-320e-428c-87b9-bae8505db5c1/0b318e7c-320e-428c-87b9-bae8505db5c1.jsonl",
+      "date": "2026-05-25",
+      "topics": ["trace-fidelity", "mermaid-sequence", "798fce1c64ac3cacf171bbd8339be74c"],
+      "traceId": "798fce1c64ac3cacf171bbd8339be74c",
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "rg"]
+    },
+    {
+      "id": "9f42b26d-803d-41cd-825e-004086f7af06",
+      "transcript": "docs/agent-transcripts/9f42b26d-803d-41cd-825e-004086f7af06/9f42b26d-803d-41cd-825e-004086f7af06.jsonl",
+      "date": "2026-05-25",
+      "topics": ["3-day-error-scan", "all-services-broad-scan"],
+      "userQueries": 2,
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "ApplyPatch", "ReadLints"]
+    },
+    {
+      "id": "48329349-5e00-4b59-b508-a837122cca49",
+      "transcript": "docs/agent-transcripts/48329349-5e00-4b59-b508-a837122cca49/48329349-5e00-4b59-b508-a837122cca49.jsonl",
+      "date": "2026-05-25",
+      "topics": ["3-day-error-scan", "priority-list", "canvas"],
+      "toolCalls": ["ReadFile", "Glob", "CallMcpTool", "ApplyPatch"]
+    },
+    {
+      "id": "6b4ba9cb-8f96-4fdc-9fba-644152e42e95",
+      "transcript": "docs/agent-transcripts/6b4ba9cb-8f96-4fdc-9fba-644152e42e95/6b4ba9cb-8f96-4fdc-9fba-644152e42e95.jsonl",
+      "date": "2026-05-25",
+      "topics": ["task-progress-getJourney", "in-progress"],
+      "traceId": "6ec5175af7ae31be0df871290745f5fa",
+      "toolCalls": ["ReadFile"]
+    },
+    {
+      "id": "8229320a-371c-406e-a4f9-3b5a46b538b8",
+      "transcript": "docs/agent-transcripts/8229320a-371c-406e-a4f9-3b5a46b538b8/8229320a-371c-406e-a4f9-3b5a46b538b8.jsonl",
+      "date": "2026-05-25",
+      "topics": ["github-export", "chat-archive"],
+      "note": "Current session — packaging for external analysis"
+    }
+  ]
+}
